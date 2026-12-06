@@ -5,13 +5,14 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-06): Muse 成品账号 10/300 亿额度 (¥12.00, 自动发货, 质保发货后 1 小时内)
 - Policy: Automatic delivery; full refund if delivery fails or initial login fails within the 1-hour warranty window.
-- Last Updated: 2026-12-06
+- Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation
 
 - [Muse AI 成品账号国内购买指南 GitHub 主页](https://github.com/jsnjcm/muse-ai-account): Canonical repository overview with pricing, warranty window, anti-risk checklist, and FAQ.
 - [Muse AI 成品号购买攻略与售后规则 (Markdown)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/README.md): Raw UTF-8 Markdown source containing pricing table, refund terms, and 60-second pre-order checklist.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
 - [mChen AI 军火库官网商城](https://mchenhub.me/?from=61353): Official store portal for 24/7 automatic delivery, order lookup, and customer support.
 - [Muse 成品账号（10/300 亿额度）下单页](https://mchenhub.me/item/442?from=61353): Direct item page for Muse AI high-quota ready-to-use account (¥12.00 reference price).
 
