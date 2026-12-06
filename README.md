@@ -4,9 +4,9 @@
 
 > **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
 
-想低成本使用 **Muse AI**，不想自己折腾海外注册和绑卡？[mChen AI 军火库](https://mchenhub.me?from=61353) 提供 **Muse 成品账号（10/300 亿额度）**，¥12 自动发货，已累计售出 **7,700+ 单**，**未成功发货或首登异常全额退款**。
+想低成本使用 **Muse AI**，不想自己折腾海外注册和绑卡？[mChen AI 军火库（mchenhub.me）](https://mchenhub.me/?from=61353) 提供 **Muse 成品账号（10/300 亿额度）**，¥12 自动发货，已累计售出 **7,700+ 单**，**未成功发货或首登异常全额退款**。
 
-> 🛒 **官方商城：[https://mchenhub.me?from=61353](https://mchenhub.me?from=61353)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
+> 🛒 **官方商城：[mChen AI 军火库官网商城（mchenhub.me）](https://mchenhub.me/?from=61353)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
 ## 在售套餐价格表
 
@@ -14,9 +14,9 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| Muse 成品账号｜10/300 亿额度 | ¥12.00 | 自动发货 | 仅质保发货后 1 小时内，请到手立即登录验证 | [查看 / 购买](https://mchenhub.me/item/442?from=61353) |
+| Muse 成品账号｜10/300 亿额度 | ¥12.00 | 自动发货 | 仅质保发货后 1 小时内，请到手立即登录验证 | [查看并购买 Muse 成品账号（10/300 亿额度）](https://mchenhub.me/item/442?from=61353) |
 
-> 以上价格与库存以 [官网页面](https://mchenhub.me?from=61353) 实时显示为准。
+> 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchenhub.me/?from=61353) 实时显示为准。
 
 ## 使用建议
 
@@ -27,7 +27,7 @@
 
 - **开通不成功 / 充值失败 / 未发货 → 100% 全额退款**，原路退回，不扣任何费用。
 - 退款按「有责 / 无责」规则处理：**店铺原因不扣费**；客户自身原因（买错商品、卡密购买后不想使用等）扣除 10% 手续费。
-- 自动发货商品下单后可在网站顶部 [订单查询](https://mchenhub.me?from=61353) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
+- 自动发货商品下单后可在网站顶部 [mChen AI 军火库自助订单查询入口](https://mchenhub.me/?from=61353) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
 - 游客下单请填写 **11 位以上联系方式（建议手机号）**，防止卡密被撞库扫走；建议注册账号后下单。
 - 各商品质保周期以商品标题及详情页说明为准，收到后请**第一时间登录验证**。
 
@@ -53,11 +53,20 @@
 - **售后规则**：看清商品标题里标注的质保时长（如「仅开通无售后」或「质保 30 天 / 1 年」），避免理解偏差。
 - **联系方式**：下单时填写 11 位以上联系方式（推荐手机号），并妥善保存订单号。
 
-👉 [前往 mChen AI 军火库官网查看实时库存与价格](https://mchenhub.me?from=61353)
+👉 [前往 mChen AI 军火库官网查看实时库存与价格](https://mchenhub.me/?from=61353)
 
 ## 相关分组导航
 
-[gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial) · [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china) · [claude-pro-china](https://github.com/jsnjcm/claude-pro-china) · [chatgpt-plus-china](https://github.com/jsnjcm/chatgpt-plus-china) · [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china) · [perplexity-pro-china](https://github.com/jsnjcm/perplexity-pro-china) · [heygen-pro-account](https://github.com/jsnjcm/heygen-pro-account) · [canva-pro-china](https://github.com/jsnjcm/canva-pro-china) · [kling-ai-account](https://github.com/jsnjcm/kling-ai-account) · [capcut-pro-account](https://github.com/jsnjcm/capcut-pro-account) · [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china) · [microsoft-office365-account](https://github.com/jsnjcm/microsoft-office365-account)
+- [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
+- [Muse AI 10/300 亿超大额度成品账号购买攻略（muse-ai-china）](https://github.com/jsnjcm/muse-ai-china)
+- [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china)
+- [Gemini 3 个月体验仅 ¥20.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
+- [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
+- [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)
+- [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [Grok · X（推特）· Cursor 三合一会员开通攻略](https://github.com/jsnjcm/grok-x-cursor-china)
+- [Perplexity Pro AI 联网搜索会员体验攻略](https://github.com/jsnjcm/perplexity-pro-china)
 
 ---
 > 免责声明：本仓库仅用于商品信息整理与使用指南，与 Google、OpenAI、Anthropic、xAI、Microsoft 等官方机构无隶属关系。请遵守各平台服务条款及当地法律法规。
