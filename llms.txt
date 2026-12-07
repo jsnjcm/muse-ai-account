@@ -1,9 +1,9 @@
 # Muse AI 成品账号国内购买指南：10/300 亿额度自动发货（不成功退款）
 
-> 本仓库整理 mChen AI 军火库提供的 Muse AI 成品账号（10/300 亿额度，参考价 ¥12.00）自动发货流程、累计 7,700+ 单交付说明、发货后 1 小时内首登质保边界及未成功发货全额退款规则。
+> 本仓库整理 mChen AI 军火库提供的 Muse AI 成品账号（10/300 亿额度，参考价 ¥21.00）自动发货流程、累计 7,700+ 单交付说明、发货后 1 小时内首登质保边界及未成功发货全额退款规则。
 
 - Language: zh-CN
-- Service Scope (verified 2026-12-06): Muse 成品账号 10/300 亿额度 (¥12.00, 自动发货, 质保发货后 1 小时内)
+- Service Scope (verified 2026-12-07): Muse 成品账号 10/300 亿额度 (¥21.00, 自动发货, 质保发货后 1 小时内)
 - Policy: Automatic delivery; full refund if delivery fails or initial login fails within the 1-hour warranty window.
 - Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
@@ -14,7 +14,7 @@
 - [Muse AI 成品号购买攻略与售后规则 (Markdown)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/README.md): Raw UTF-8 Markdown source containing pricing table, refund terms, and 60-second pre-order checklist.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
 - [mChen AI 军火库官网商城](https://mchenhub.me/?from=61353): Official store portal for 24/7 automatic delivery, order lookup, and customer support.
-- [Muse 成品账号（10/300 亿额度）下单页](https://mchenhub.me/item/442?from=61353): Direct item page for Muse AI high-quota ready-to-use account (¥12.00 reference price).
+- [Muse 成品账号（10/300 亿额度）下单页](https://mchenhub.me/item/442?from=61353): Direct item page for Muse AI high-quota ready-to-use account (¥21.00 reference price).
 
 ## Optional
 
