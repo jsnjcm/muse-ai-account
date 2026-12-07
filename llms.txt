@@ -18,6 +18,7 @@
 
 ## Optional
 
+- [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
 - [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china): Sibling Muse AI guide with cross-repo comparisons.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Multi-platform AI subscription directory covering Gemini, ChatGPT, Claude, HeyGen, and Muse AI.
 - [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china): AI digital human video generation subscription guide.
