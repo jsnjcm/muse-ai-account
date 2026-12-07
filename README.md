@@ -2,7 +2,7 @@
 
 **本仓库是 Muse AI 成品账号（10/300 亿额度，参考价 ¥21.00）国内购买与使用指南**，汇总自动发货流程、累计 7,700+ 单交付说明、发货后 1 小时内首登质保边界及未成功发货全额退款规则。
 
-> **最后更新（Last Updated）**：2026-12-07 ｜ **价格与规则核验**：2026-12-06
+> **最后更新（Last Updated）**：2026-12-08 ｜ **价格与规则核验**：2026-12-08
 
 ## 30 秒速览（TL;DR）与适用边界
 
@@ -109,7 +109,7 @@ Muse AI 成品账号（10/300 亿额度，¥21.00）自动发货后，若提示�
 - [Muse AI 10/300 亿超大额度成品账号购买攻略（muse-ai-china）](https://github.com/jsnjcm/muse-ai-china)
 - [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
 - [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china)
-- [Gemini 3 个月体验仅 ¥20.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
+- [Gemini 3 个月体验仅 ¥22.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
 - [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
 - [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
@@ -121,5 +121,6 @@ Muse AI 成品账号（10/300 亿额度，¥21.00）自动发货后，若提示�
 
 ## 更新日志
 
+- **2026-12-08**：同步相关分组导航中 `gemini-3month-trial` 价格描述为 ¥22.90，消除跨仓库价格漂移。
 - **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点、`llms-full.txt` 全量检索文档，以及各章节 Answer-First 结论先导与官方美元原价基准引用。
 - **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。
