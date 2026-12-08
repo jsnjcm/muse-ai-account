@@ -7,7 +7,7 @@
 - **Scope**: Muse AI high-quota (10B/300B) ready-to-use account buying guide with 7,700+ historical deliveries, 24/7 auto-delivery, and 1-hour first-login warranty.
 - **Canonical Repository**: `https://github.com/jsnjcm/muse-ai-account`
 - **Official Store Portal**: https://mchenhub.me/item/442?from=61353 (`mchenhub.me`)
-- **Last Verified**: `2026-12-08`
+- **Last Verified**: `2026-12-09`
 
 ## Verified Pricing & Warranty Invariants
 
