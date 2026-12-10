@@ -8,6 +8,7 @@
 - Policy: Automatic delivery; full refund if delivery fails or initial login fails within the 1-hour warranty window.
 - Last Updated: 2026-12-10
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-10
+- Agent & Portal Loop: [llms.txt](./llms.txt) | [AGENTS.md](./AGENTS.md) | [mChen AI 军火库官网商城（mchenhub.me）](https://mchenhub.me/?from=61353)
 
 ---
 

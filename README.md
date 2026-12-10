@@ -3,6 +3,7 @@
 国内注册 **Muse AI** 并获取高额度受限于海外支付门槛与 $20–$100/月订阅成本。**Muse AI 成品账号（10/300 亿额度，¥21.00 自动发货）** 已累计售出 **7,700+ 单**，支持 24 小时自助提卡与发货后 **1 小时内**首登质保，发货异常全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchenhub.me/?from=61353)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
