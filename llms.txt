@@ -18,6 +18,8 @@
 
 ## Optional
 
+- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/CITATION.cff): Machine-readable citation metadata (CFF 1.2.0) for scholarly and metadata indexers.
+
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
 - [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/CLAUDE.md): Lightweight CLAUDE.md pointer referencing AGENTS.md as single source of truth with Always/Ask/Never boundaries.
 - [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china): Sibling Muse AI guide with cross-repo comparisons.

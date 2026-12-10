@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "Muse AI 成品账号国内购买指南：10/300 亿额度自动发货（不成功退款）"
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.10"
+date-released: "2026-12-10"
+url: "https://github.com/jsnjcm/muse-ai-account"
+repository-code: "https://github.com/jsnjcm/muse-ai-account"
+keywords:
+  - "muse"
+  - "ai"
+  - "account"
+  - "china"
+  - "ai-subscription"
+  - "mchenhub"
