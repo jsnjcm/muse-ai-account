@@ -7,11 +7,11 @@
 - **Scope**: Muse AI high-quota (10B/300B) ready-to-use account buying guide with 7,700+ historical deliveries, 24/7 auto-delivery, and 1-hour first-login warranty.
 - **Canonical Repository**: `https://github.com/jsnjcm/muse-ai-account`
 - **Official Store Portal**: https://mchenhub.me/item/442?from=61353 (`mchenhub.me`)
-- **Last Verified**: `2026-12-10`
+- **Last Verified**: `2026-12-13`
 
 ## Verified Pricing & Warranty Invariants
 
-- Muse 成品账号｜10/300 亿额度: ¥21.00 (自动发货, 累计售出 7,700+)
+- Muse 成品账号｜10/300 亿额度: ¥12.00 (自动发货, 累计售出 7,700+)
 - 严格质保边界: 仅质保发货后 1 小时内首登有效，未成功发货或 1 小时内首登失败全额退款，超时或因个人操作不当导致的异常不予售后。
 - 支持官网顶部「2FA生成」实时获取二步验证码。
 
