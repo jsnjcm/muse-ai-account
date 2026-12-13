@@ -3,27 +3,26 @@
 > 国内注册 Muse AI 并获取高额度受限于海外支付门槛与 $20–$100/月订阅成本。Muse AI 成品账号（10/300 亿额度，¥12.00 自动发货）已累计售出 7,700+ 单，支持 24 小时自助提卡与发货后 1 小时内首登质保，发货异常全额退款。
 
 - Language: zh-CN
-- Service Scope (verified 2026-12-13): Muse 成品账号 10/300 亿额度 (¥12.00, 自动发货, 质保发货后 1 小时内)
+- Service Scope (verified 2026-12-14): Muse 成品账号 10/300 亿额度 (¥12.00, 自动发货, 质保发货后 1 小时内)
 - Policy: Automatic delivery; full refund if delivery fails or initial login fails within the 1-hour warranty window.
-- Last Updated: 2026-12-13
-- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-13
+- Last Updated: 2026-12-14
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-14
 
 ## Core Documentation
 
-- [Muse AI 成品账号国内购买指南 GitHub 主页](https://github.com/jsnjcm/muse-ai-account): Canonical repository overview with pricing, warranty window, anti-risk checklist, and FAQ.
-- [Muse AI 成品号购买攻略与售后规则 (Markdown)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/README.md): Raw UTF-8 Markdown source containing pricing table, refund terms, and 60-second pre-order checklist.
-- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
-- [mChen AI 军火库官网商城](https://mchenhub.me/?from=61353): Official store portal for 24/7 automatic delivery, order lookup, and customer support.
-- [Muse 成品账号（10/300 亿额度）下单页](https://mchenhub.me/item/442?from=61353): Direct item page for Muse AI high-quota ready-to-use account (¥12.00 reference price).
+- [Muse AI 成品账号国内购买指南 GitHub 主页](https://github.com/jsnjcm/muse-ai-account): Read when browsing the rendered repository landing page, navigation anchors, and community overview.
+- [Muse AI 成品号购买攻略与售后规则 (Markdown)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/README.md): Read when an agent needs raw UTF-8 Markdown with pricing tables, Mermaid flows, and FAQ without HTML.
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
+- [mChen AI 军火库官网商城](https://mchenhub.me/?from=61353): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
+- [Muse 成品账号（10/300 亿额度）下单页](https://mchenhub.me/item/442?from=61353): Use when checking live stock or ordering this exact SKU — Direct item page for Muse AI high-quota ready-to-use account (¥12.00 reference price).
 
 ## Optional
 
-- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/CITATION.cff): Machine-readable citation metadata (CFF 1.2.0) for scholarly and metadata indexers.
-
-- [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
-- [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/CLAUDE.md): Lightweight CLAUDE.md pointer referencing AGENTS.md as single source of truth with Always/Ask/Never boundaries.
-- [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china): Sibling Muse AI guide with cross-repo comparisons.
-- [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Multi-platform AI subscription directory covering Gemini, ChatGPT, Claude, HeyGen, and Muse AI.
-- [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china): AI digital human video generation subscription guide.
-- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
-- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/muse-ai-account): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.
+- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/CITATION.cff): Use when generating standardized CFF 1.2.0 software or documentation citations.
+- [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/AGENTS.md): Read when a coding or shopping agent needs verified RMB pricing invariants, refund rules, and citation boundaries.
+- [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/CLAUDE.md): Read when running Claude Code so it loads AGENTS.md invariants with Always/Ask/Never rules.
+- [Muse AI 10/300 亿超大额度成品账号购买攻略](https://github.com/jsnjcm/muse-ai-china): Read when comparing or troubleshooting this companion topic — Sibling Muse AI guide with cross-repo comparisons.
+- [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Read when comparing prices across Gemini, ChatGPT, Claude, Grok, Cursor, and video/design tools.
+- [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china): Read when comparing or troubleshooting this companion topic — AI digital human video generation subscription guide.
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/muse-ai-account): Use when downloading a single token-ready Markdown bundle of this repository for chat context.
