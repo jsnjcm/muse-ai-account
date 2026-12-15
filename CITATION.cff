@@ -1,18 +1,22 @@
 cff-version: 1.2.0
 message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
 title: "Muse AI 成品账号国内购买指南：10/300 亿额度自动发货（不成功退款）"
+abstract: "Bilingual (zh-CN / en) purchase and verification guide for Muse AI Dedicated Accounts (10/300B quota, ¥12.00, 24/7 auto-delivery, 7,700+ sold) featuring in-site 2FA Generator instructions and a strict 1-hour post-delivery first-login warranty."
 type: dataset
 authors:
   - alias: "jsnjcm"
     name: "mChen AI 军火库"
-version: "2026.12.10"
-date-released: "2026-12-10"
+version: "2026.12.15"
+date-released: "2026-12-15"
 url: "https://github.com/jsnjcm/muse-ai-account"
 repository-code: "https://github.com/jsnjcm/muse-ai-account"
 keywords:
-  - "muse"
-  - "ai"
-  - "account"
+  - "muse-ai"
+  - "muse-ai-account"
+  - "300b-quota"
+  - "2fa-generator"
+  - "auto-delivery"
   - "china"
-  - "ai-subscription"
+  - "llms-txt"
+  - "bilingual-docs"
   - "mchenhub"
