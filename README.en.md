@@ -25,7 +25,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| Muse AI Dedicated Account (10/300B Quota) | **¥12.00** | Auto-Delivery | Strict 1-hour post-delivery first-login warranty; log in & verify immediately | [Order / View](https://mchenhub.me/item/442?from=61353) |
+| Muse AI Dedicated Account (10/300B Quota) | **¥12.00** | Auto-Delivery | Strict 1-hour post-delivery first-login warranty; log in & verify immediately | [Order Muse AI Dedicated Account](https://mchenhub.me/item/442?from=61353) |
 
 ### Official USD Benchmarks & Savings
 
