@@ -1,7 +1,7 @@
 # Muse AI Account China Purchase Guide: 10/300B Quota at ¥12.00
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/muse-ai-account) ｜ [mChen AI Store (mchenhub.me)](https://mchenhub.me/?from=61353)
 
 Skip $20–$100/month overseas card hurdles for **Muse AI**. Order a **Muse AI Dedicated Account (10/300B quota, ¥12.00, 24/7 auto-delivery)** with **7,700+ orders fulfilled**, built-in **2FA code generation**, and a strict **1-hour post-delivery first-login warranty**—100% full refund on delivery failure.
@@ -30,6 +30,28 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ### Official USD Benchmarks & Savings
 
 - **Muse AI Official ($20–$100/mo)**: **¥12.00** dedicated high-quota account removes card barriers for fast verification.
+
+<a id="comparison"></a>
+## Muse AI Dedicated Account (¥12.00) vs Self-Registration Trial
+
+With **7,700+ verified orders**, the **Muse AI Dedicated Account (10/300B Quota, ¥12.00)** delivers instant automated credentials with built-in **2FA Generator** support—eliminating foreign registration friction under a strict **1-hour post-delivery first-login warranty**.
+
+| Comparison Dimension | Muse AI Dedicated Account (¥12.00) | Self-Registration / DIY Setup |
+| --- | --- | --- |
+| **Cost & Delivery** | **¥12.00** · 24/7 auto-delivery | Free/paid tiers gated by overseas verification |
+| **Quota Scope** | 10/300B ultra-quota testing | Standard starter allocation |
+| **2FA & Lookup Security** | In-site `2FA Generator` + 11+ char lookup password | Manual email/SMS setup required |
+| **Warranty Window** | **Strict 1-hour post-delivery first-login warranty** | Self-managed |
+
+<a id="compatibility"></a>
+## Muse AI Web & 2FA Verification Compatibility Matrix
+
+Because the **1-hour first-login warranty** starts immediately upon automated delivery, verify your clean static IP and browser profile *before* checkout so you can redeem your 6-digit 2FA code right away.
+
+| Product / Tool | Supported Clients & Surfaces | Recommended Network & Order Setup | Warranty & Usage Rule |
+| --- | --- | --- | --- |
+| **Muse AI Dedicated Account (¥12.00)** | Muse AI Web workspace for ultra-quota generation & prompt testing | Clean overseas static IP (Global mode) + isolated Chrome profile | 7,700+ sold; valid strictly within **1 hour** of delivery for first login |
+| **Order Lookup & 2FA Generator** | `mchenhub.me` top `Order Lookup` & `2FA Generator` (desktop/mobile) | Enter an **11+ character mobile/password** at checkout to prevent scraping | Never share one account across multiple users or rapidly rotate IPs |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
