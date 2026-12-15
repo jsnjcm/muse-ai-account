@@ -1,8 +1,8 @@
 # Muse AI Account China Purchase Guide: 10/300B Quota at ¥12.00
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/muse-ai-account) ｜ [mChen AI Store (mchenhub.me)](https://mchenhub.me/?from=61353)
+> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/muse-ai-account) ｜ [mChen AI Store (mchenhub.me)](https://mchenhub.me/?from=61353)
 
 Skip $20–$100/month overseas card hurdles for **Muse AI**. Order a **Muse AI Dedicated Account (10/300B quota, ¥12.00, 24/7 auto-delivery)** with **7,700+ orders fulfilled**, built-in **2FA code generation**, and a strict **1-hour post-delivery first-login warranty**—100% full refund on delivery failure.
 
@@ -52,24 +52,23 @@ Use the **2FA Generator** at the top of `mchenhub.me` right after fetching your 
 <a id="related"></a>
 ## Related Repositories
 
-- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
-- [muse-ai-china](https://github.com/jsnjcm/muse-ai-china)
-- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [heygen-pro-china](https://github.com/jsnjcm/heygen-pro-china)
-- [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial)
-- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
-- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
-- [chatgpt-plus-pro-codex-china](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
-- [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china)
-- [perplexity-pro-china](https://github.com/jsnjcm/perplexity-pro-china)
-- [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china)
+- [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
+- [Muse AI 10/300B Ultra-Quota Account & 2FA Verification Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-china)
+- [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥214.50)](https://github.com/jsnjcm/heygen-pro-china)
+- [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥661)](https://github.com/jsnjcm/gemini-pro-china)
+- [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
+- [ChatGPT Plus, Pro $200 & Codex Credits China Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [Grok, X Premium & Cursor 3-in-1 Monthly Subscription Guide (¥65–¥1,466)](https://github.com/jsnjcm/grok-x-cursor-china)
+- [Perplexity Pro AI Search China Trial Guide](https://github.com/jsnjcm/perplexity-pro-china)
+- [YouTube Premium Monthly CDK Activation Guide (¥62.00)](https://github.com/jsnjcm/youtube-premium-china)
 
 <a id="sources"></a>
 ## Official Verification Sources
 
-- **Muse AI 官方站点**：[Muse AI 官方网站（muse.ai）](https://muse.ai)
-- **实时库存、自助查单与 2FA 取码**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchenhub.me/?from=61353) ｜ [Muse 成品账号下单页（item/442）](https://mchenhub.me/item/442?from=61353)
-- **机器可读定价与规则真值源**：[llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **Muse AI Official Site**: [Muse AI (muse.ai)](https://muse.ai)
+- **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchenhub.me/?from=61353) | [Muse AI Account Order Page (item/442)](https://mchenhub.me/item/442?from=61353) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff)
 
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.
