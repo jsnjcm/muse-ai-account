@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-16): Muse 成品账号 10/300 亿额度 (¥12.00, 自动发货, 质保发货后 1 小时内)
 - Policy: Automatic delivery; full refund if delivery fails or initial login fails within the 1-hour warranty window.
-- Last Updated: 2026-12-16T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T00:00:00Z
+- Last Updated: 2026-12-16T19:50:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T11:50:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
@@ -28,3 +28,4 @@
 - [HeyGen Pro AI 数字人视频生成会员购买攻略](https://github.com/jsnjcm/heygen-pro-china): Read when comparing or troubleshooting this companion topic — AI digital human video generation subscription guide.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Read when navigating the master profile directory across all live mChen AI subscription guides.
 - [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/muse-ai-account): Use when downloading a single token-ready Markdown bundle of this repository for chat context.
+- [GitMCP Live MCP Endpoint](https://gitmcp.io/jsnjcm/muse-ai-account): Use when connecting Cursor, Claude Code, or Windsurf directly to this repository's live docs via MCP.
