@@ -3,10 +3,10 @@
 > 国内注册 Muse AI 并获取高额度受限于海外支付门槛与 $20–$100/月订阅成本。Muse AI 成品账号（10/300 亿额度，¥12.00 自动发货）已累计售出 7,700+ 单，支持 24 小时自助提卡与发货后 1 小时内首登质保，发货异常全额退款。
 
 - Languages: zh-CN (README.md), en (README.en.md)
-- Service Scope (verified 2026-12-17): Muse 成品账号 10/300 亿额度 (¥12.00, 自动发货, 质保发货后 1 小时内)
+- Service Scope (verified 2026-12-18): Muse 成品账号 10/300 亿额度 (¥12.00, 自动发货, 质保发货后 1 小时内)
 - Policy: Automatic delivery; full refund if delivery fails or initial login fails within the 1-hour warranty window.
-- Last Updated: 2026-12-17T13:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-17T05:30:00Z
+- Last Updated: 2026-12-18T01:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-17T17:30:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
