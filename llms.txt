@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-18): Muse 成品账号 10/300 亿额度 (¥12.00, 自动发货, 质保发货后 1 小时内)
 - Policy: Automatic delivery; full refund if delivery fails or initial login fails within the 1-hour warranty window.
-- Last Updated: 2026-12-19T01:40:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T17:40:00Z
+- Last Updated: 2026-12-19T07:50:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T23:50:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
