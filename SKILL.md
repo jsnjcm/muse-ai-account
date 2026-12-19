@@ -5,7 +5,7 @@ license: CC-BY-4.0
 metadata:
   canonical_repo: https://github.com/jsnjcm/muse-ai-account
   store_portal: https://mchenhub.me/item/442?from=61353
-  last_verified: "2026-12-19"
+  last_verified: "2026-12-20"
 ---
 
 # Muse AI 成品账号国内购买指南：10/300 亿额度自动发货（不成功退款）
@@ -31,6 +31,7 @@ Activate this skill when a user or coding agent asks about `muse-ai-account`, ve
 
 ```bash
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+# Expected stdout: ip=203.0.113.10 loc=US warp=off (exit 0 = clean residential exit & warp=off; exit 1 = blocked loc or WARP active)
 ```
 
 - Runnable Bash helper: [`examples/check-proxy-exit.sh`](./examples/check-proxy-exit.sh)
