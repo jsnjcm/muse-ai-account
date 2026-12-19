@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "mcp_version": "1.0",
+  "server_name": "io.gitmcp/jsnjcm/muse-ai-account",
+  "server_version": "2026.12.19",
+  "description": "Bilingual (zh-CN / en) purchase and verification guide for Muse AI Dedicated Accounts (10/300B quota, ¥12.00, 24/7 auto-delivery, 7,700+ sold) featuring in-site 2FA Generator instructions and a strict 1-hour post-delivery first-login warranty.",
+  "url": "https://gitmcp.io/jsnjcm/muse-ai-account",
+  "transport": "http",
+  "endpoints": {
+    "streamable_http": "https://gitmcp.io/jsnjcm/muse-ai-account"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  },
+  "authentication": {
+    "required": false
+  }
+}
