@@ -168,7 +168,7 @@ Muse AI 成品账号（10/300 亿额度，¥12.00）自动发货后，若提示�
 - **备好独立浏览器环境**：提前开启全局稳定节点并新建独立 Chrome Profile，避免到手后临时排查网络耽误质保窗口。
 - **确认商品为独立成品号**：本单交付的是带 10/300 亿额度的独立成品账号，并非向个人原有 Muse 账号充值。
 - **设置 11 位以上订单密码**：游客下单务必填写 11 位以上手机号，付款后第一时间在官网订单查询页提取卡密并登录。
-- **延伸与视频创作联动**：精简版选型可参阅 [Muse AI 超大额度成品号攻略（muse-ai-china）](https://github.com/jsnjcm/muse-ai-china)，视频口播制作可搭配 [HeyGen Pro 1 个月会员购买攻略（¥214.50）](https://github.com/jsnjcm/heygen-pro-china)。
+- **延伸与视频创作联动**：精简版选型可参阅 [Muse AI 超大额度成品号攻略（muse-ai-china）](https://github.com/jsnjcm/muse-ai-china)，视频口播制作可搭配 [HeyGen Pro 1 个月会员购买攻略（¥201.00）](https://github.com/jsnjcm/heygen-pro-china)。
 
 👉 [前往 mChen AI 军火库官网查看实时库存与价格](https://mchenhub.me/?from=61353)
 
