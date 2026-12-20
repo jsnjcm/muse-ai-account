@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/muse-ai-account",
-  "server_version": "2026.12.20",
+  "server_version": "2026.12.21",
   "description": "Bilingual (zh-CN / en) purchase and verification guide for Muse AI Dedicated Accounts (10/300B quota, ¥12.00, 24/7 auto-delivery, 7,700+ sold) featuring in-site 2FA Generator instructions and a strict 1-hour post-delivery first-login warranty.",
   "url": "https://gitmcp.io/jsnjcm/muse-ai-account",
   "transport": "http",
@@ -36,14 +36,14 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5082,
-        "approx_tokens": 1694
+        "bytes": 5047,
+        "approx_tokens": 1683
       },
       {
         "path": "AGENTS.md",
         "role": "pricing-invariants",
-        "bytes": 3937,
-        "approx_tokens": 1313
+        "bytes": 3893,
+        "approx_tokens": 1298
       },
       {
         "path": "SKILL.md",
@@ -54,20 +54,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 16043,
-        "approx_tokens": 5348
+        "bytes": 15889,
+        "approx_tokens": 5297
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 27639,
-        "approx_tokens": 9213
+        "bytes": 27380,
+        "approx_tokens": 9127
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 32308,
-        "approx_tokens": 10770
+        "bytes": 31990,
+        "approx_tokens": 10664
       }
     ]
   }
