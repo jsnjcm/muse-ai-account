@@ -1,12 +1,12 @@
 # Muse AI Account China Purchase Guide: 10/300B Quota at ¥12.00 — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchenhub.me/?from=61353)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`muse-ai-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Muse AI high-quota (10B/300B) ready-to-use account buying guide with 7,700+ historical deliveries, 24/7 auto-delivery, and 1-hour first-login warranty. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchenhub.me/?from=61353).
 
 <a id="invariants"></a>
-## Verified Pricing & Refund Invariants (English Summary)
+## What Are the Verified Pricing & Refund Invariants? (English Summary)
 
 - Muse 成品账号｜10/300 亿额度: ¥12.00 (自动发货, 累计售出 7,700+)
 - 严格质保边界: 仅质保发货后 1 小时内首登有效，未成功发货或 1 小时内首登失败全额退款，超时或因个人操作不当导致的异常不予售后。
