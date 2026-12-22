@@ -4,9 +4,11 @@
     {
       "name": "muse-ai-account",
       "type": "skill-md",
-      "description": "国内注册 Muse AI 并获取高额度受限于海外支付门槛与 $20–$100/月订阅成本。Muse AI 成品账号（10/300 亿额度，¥12.00 自动发货）已累计售出 7,700+ 单，支持 24 小时自助提卡与发货后 1 小时内首登质保，发货异常全额退款。 Scope: Muse 成品账号 10/300 亿额度 (¥12.00, 自动发货, 质保发货后 1 小时内) Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/muse-ai-account.",
+      "description": "Muse AI 10/300B Account (¥12.00, item/442, 7,700+ sold, 1h warranty) via mchenhub.me. Load SKILL.md for 24h auto-delivery, 2FA & refund rules.",
       "url": "https://raw.githubusercontent.com/jsnjcm/muse-ai-account/main/SKILL.md",
-      "digest": "sha256:f756bb0bd7a4aeac486772e84fbf29f69734554c319fe71ddc4df8e465b13cc7"
+      "digest": "sha256:f756bb0bd7a4aeac486772e84fbf29f69734554c319fe71ddc4df8e465b13cc7",
+      "uri": "skill://muse-ai-account/SKILL.md",
+      "summary_approx_tokens": 36
     }
   ]
 }
