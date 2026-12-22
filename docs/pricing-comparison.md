@@ -1,7 +1,7 @@
 # Muse AI Account China Purchase Guide: 10/300B Quota at ¥12.00 — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchenhub.me/?from=61353)
-> **Last Verified**: `2026-12-23` (`2026-12-23T02:00:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`muse-ai-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Muse AI high-quota (10B/300B) ready-to-use account buying guide with 7,700+ historical deliveries, 24/7 auto-delivery, and 1-hour first-login warranty. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchenhub.me/?from=61353).
 
