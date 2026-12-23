@@ -1,7 +1,7 @@
 # Muse AI Account China Purchase Guide: 10/300B Quota at ¥12.00 — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchenhub.me/?from=61353)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`muse-ai-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Muse AI high-quota (10B/300B) ready-to-use account buying guide with 7,700+ historical deliveries, 24/7 auto-delivery, and 1-hour first-login warranty. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -62,7 +63,8 @@ Muse AI 成品账号（10/300 亿额度，¥12.00）自动发货后，若提示�
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
 
-**输出与退出码解读（Output & Exit Codes）**：若 `loc` 为支持地区且 `warp=off`（[`examples/check-proxy-exit.sh`](../examples/check-proxy-exit.sh) / [`.ps1`](../examples/check-proxy-exit.ps1) 返回退出码 `0`），即可继续登录或使用；若返回 `loc=CN`/`HK`/`MO`/`RU` 或 `warp=on`（退出码 `1`），须先切换独享静态住宅 IP 并开启全局代理后复测。
+> [!WARNING]
+> **输出与退出码解读（Output & Exit Codes）**：若 `loc` 为支持地区且 `warp=off`（[`examples/check-proxy-exit.sh`](../examples/check-proxy-exit.sh) / [`.ps1`](../examples/check-proxy-exit.ps1) 返回退出码 `0`），即可继续登录或使用；若返回 `loc=CN`/`HK`/`MO`/`RU` 或 `warp=on`（退出码 `1`），须先切换独享静态住宅 IP 并开启全局代理后复测。
 
 <a id="zh-compatibility"></a>
 ## Muse AI 成品账号支持哪些使用端与网络环境？兼容矩阵（Compatibility）
@@ -84,7 +86,9 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **1 小时首登异常与未发货全额退款**：**Muse 成品账号（10/300 亿额度，¥12.00）** 自动发货后，如遇系统未出卡、密码无效或发货后 **1 小时内** 首登核验失败，联系客服核实即享 **100% 全额退款**。
 - **有责/无责退费标准**：商品本身或发货故障由店铺担责，原路退还不扣费；若因买家个人误拍或未及时在 1 小时质保窗内操作后主动退单，按规则扣除 **10%** 手续费。
 - **24 小时自动提卡与 2FA 取码**：支付完成后直接在 [mChen AI 军火库自助订单查询入口](https://mchenhub.me/?from=61353) 提取账号与密钥，若需二步验证码可使用网站顶部「2FA生成」工具即时获取。
-- **高强度查询密码防撞库**：未登录商城的游客下单时，务必设置 **11 位以上手机号或复杂字符** 作为订单查询凭据，防止成品账号卡密被他人猜解提走。
+
+> [!TIP]
+> **高强度查询密码防撞库**：未登录商城的游客下单时，务必设置 **11 位以上手机号或复杂字符** 作为订单查询凭据，防止成品账号卡密被他人猜解提走。
 
 <a id="en-faq"></a>
 ## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
